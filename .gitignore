@@ -1,0 +1,24 @@
+# Python environment
+.venv/
+
+# IDE settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Original DEM excluded due to GitHub file size limit
+/data/DGM.tif
+
+# Auxiliary files for excluded DEM
+/data/DGM.tif.aux.xml
+/data/DGM.tif.ovr
+
+# Generated Marimo session data
+/script/__marimo__/session/
